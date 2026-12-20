@@ -50,7 +50,7 @@ def create_app(database_path: Path | None = None, *, seed_demo: bool = False) ->
             "Controle o estoque de uma papelaria. Cadastre produtos e registre entradas, saídas e ajustes. "
             "Consulte o saldo, o histórico e a lista de produtos abaixo do mínimo."
         ),
-        version="0.1.0",
+        version="1.0.0",
         lifespan=lifespan,
         redoc_url=None,
         swagger_ui_parameters={"docExpansion": "list", "defaultModelsExpandDepth": -1, "validatorUrl": None},

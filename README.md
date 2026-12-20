@@ -8,6 +8,8 @@ Uma papelaria pode registrar mercadorias recebidas e itens vendidos, consultar o
 
 ### Usar no Windows
 
+Baixe e extraia o ZIP em [Releases](https://github.com/code-by-alef/inventory-api/releases) ou use uma cópia do repositório. Mantenha o lançador na pasta extraída com os demais arquivos.
+
 1. Abra [InventoryAPI.bat](InventoryAPI.bat) com Python 3.11 ou superior. A primeira execução instala as dependências no ambiente virtual do projeto.
 2. O navegador abre a documentação interativa em `/docs`. Se a aba não abrir, copie o endereço mostrado no terminal. O Swagger UI carrega seus arquivos de um CDN e precisa de internet para renderizar. Os endpoints operam no endereço local.
 3. Para experimentar com dados fictícios, execute `InventoryAPI.bat --demo` no terminal. O banco da demonstração é temporário. No modo normal, os produtos ficam em `data/inventory.sqlite3`. Use `Ctrl+C` para encerrar.
@@ -53,6 +55,8 @@ A stationery shop can register deliveries and sales, inspect the current balance
 
 ### Run on Windows
 
+Download and extract the ZIP from [Releases](https://github.com/code-by-alef/inventory-api/releases), or use a copy of the repository. Keep the launcher in the extracted folder alongside the application files.
+
 1. Open [InventoryAPI.bat](InventoryAPI.bat) with Python 3.11 or later. On the first run, the launcher installs dependencies in the project's virtual environment.
 2. The browser opens the interactive docs at `/docs`. If it does not open automatically, copy the address from the terminal. Swagger UI loads its assets from a CDN and requires internet access to render. API endpoints run locally.
 3. Run `InventoryAPI.bat --demo` from a terminal to use fictional data in a temporary database. Regular mode stores products in `data/inventory.sqlite3`. Press `Ctrl+C` to stop the app.
@@ -91,3 +95,5 @@ python -m inventory_api.launcher --demo
 ```
 
 Run `InventoryAPI.bat --check` to verify startup against a temporary database, including the interactive docs endpoint and the low-stock list. Set the optional `INVENTORY_DB` environment variable to use another SQLite file in regular mode.
+
+[Changelog](CHANGELOG.md) · [Security policy](SECURITY.md)
