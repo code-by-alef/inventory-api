@@ -96,4 +96,6 @@ python -m inventory_api.launcher --demo
 
 Run `InventoryAPI.bat --check` to verify startup against a temporary database, including the interactive docs endpoint and the low-stock list. Set the optional `INVENTORY_DB` environment variable to use another SQLite file in regular mode.
 
-[Changelog](CHANGELOG.md) · [Security policy](SECURITY.md)
+## Licença / License
+
+[MIT](LICENSE) · [Changelog](CHANGELOG.md) · [Security policy](SECURITY.md)
